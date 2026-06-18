@@ -1,0 +1,7 @@
+fastapi>=0.115.0
+uvicorn>=0.34.0
+sqlalchemy>=2.0.51
+langchain-core>=1.4.7
+langchain-google-genai>=4.2.5
+python-dotenv>=1.2.2
+google-generativeai>=0.8.6
